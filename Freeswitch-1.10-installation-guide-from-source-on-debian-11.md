@@ -23,7 +23,7 @@ make install
 
 ## Post installation 
 
-# set permission 
+### # set permission 
 ```
 cd /usr/local
 groupadd freeswitch
@@ -32,6 +32,8 @@ chown -R freeswitch:freeswitch /usr/local/freeswitch/
 chmod -R ug=rwX,o= /usr/local/freeswitch/
 chmod -R u=rwx,g=rx /usr/local/freeswitch/bin/*
 ```
+
+### configure systemd 
 
 vim /etc/systemd/system/freeswitch.service
 
@@ -65,12 +67,16 @@ UMask=0007
 [Install]
 WantedBy=multi-user.target
 ```
+
 systemctl daemon-reload
 systemctl start freeswitch
 systemctl enable freeswitch
 
+
 check if it is running
 ps aux | grep freeswitch
+
+### Set fs_cli bash profile 
 
 vim ~/.bash_profile
 ```
@@ -80,21 +86,25 @@ export PATH
 unset USername
 ```
 
-Run a dns cache
+### DNS cashing 
 
 apt -y install unbound
 systemctl start unbound
 systemctl enable unbound
 
+### Proper entropy source
+
 apt -y install haveged
 systemctl start haveged
 systemctl enable haveged
+
+### Automatic time synchronization
 
 apt -y install chrony   # installation
 systemctl start chrony  # start
 systemctl enable chrony # auto start
 
-Reference: 
+**References:** 
 [Freeswitch installation from source ](https://freeswitch.org/confluence/display/FREESWITCH/Debian#Debian-buildfromsource)
 [Freeswitch debian post-installation ](https://freeswitch.org/confluence/display/FREESWITCH/Debian+Post-Install+Tasks)
 [Freeswitch systemd configuration on debian 11 ](https://github.com/traviscross/freeswitch/blob/master/debian/freeswitch-systemd.freeswitch.service)
