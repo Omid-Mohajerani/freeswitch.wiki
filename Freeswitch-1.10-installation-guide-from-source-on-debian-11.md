@@ -87,22 +87,25 @@ unset USername
 ```
 
 ### DNS cashing 
-
+```
 apt -y install unbound
 systemctl start unbound
 systemctl enable unbound
+```
 
 ### Proper entropy source
-
+```
 apt -y install haveged
 systemctl start haveged
 systemctl enable haveged
+```
 
 ### Automatic time synchronization
-
+```
 apt -y install chrony   # installation
 systemctl start chrony  # start
 systemctl enable chrony # auto start
+```
 
 **References:** 
 [Freeswitch installation from source ](https://freeswitch.org/confluence/display/FREESWITCH/Debian#Debian-buildfromsource)
