@@ -21,9 +21,9 @@ make
 make install
 ```
 
-## Post installation 
+## Post-installation 
 
-### # set permission 
+### Set Owner and Permissions
 ```
 cd /usr/local
 groupadd freeswitch
@@ -34,6 +34,7 @@ chmod -R u=rwx,g=rx /usr/local/freeswitch/bin/*
 ```
 
 ### configure systemd 
+systemd is the service management system that replaces System V init. It is quite thorough and requires much simpler configuration scripts called Unit Files. systemd can start FreeSWITCH™ at boot time, monitor the application, restart it if it fails, and take other useful actions.
 
 vim /etc/systemd/system/freeswitch.service
 
@@ -90,6 +91,7 @@ unset USername
 ```
 
 ### DNS cashing 
+By default, Debian has no DNS caching and every lookup goes to the server from /etc/resolv.conf. Unbound is a light, secure, and easy to use DNS caching server.
 ```
 apt -y install unbound
 systemctl start unbound
@@ -97,6 +99,7 @@ systemctl enable unbound
 ```
 
 ### Proper entropy source
+Most Debian systems may not have sufficient entropy for proper cryptography operations. Haveged is a userspace entropy daemon that is not dependent upon the standard mechanisms for harvesting randomness for the system entropy pool.
 ```
 apt -y install haveged
 systemctl start haveged
@@ -104,6 +107,7 @@ systemctl enable haveged
 ```
 
 ### Automatic time synchronization
+Chrony is a fast, secure, and easy-to-use time synchronization daemon.
 ```
 apt -y install chrony   # installation
 systemctl start chrony  # start
