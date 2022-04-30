@@ -67,11 +67,12 @@ UMask=0007
 [Install]
 WantedBy=multi-user.target
 ```
-
+enable and start freeswitch service
+```
 systemctl daemon-reload
 systemctl start freeswitch
 systemctl enable freeswitch
-
+```
 
 check if it is running
 ```
