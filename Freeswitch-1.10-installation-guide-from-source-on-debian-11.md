@@ -74,7 +74,9 @@ systemctl enable freeswitch
 
 
 check if it is running
+```
 ps aux | grep freeswitch
+```
 
 ### Set fs_cli bash profile 
 
