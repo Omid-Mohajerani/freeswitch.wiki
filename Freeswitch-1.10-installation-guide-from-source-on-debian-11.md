@@ -1,4 +1,4 @@
-Get token from signalwire
+## Get a token from signal wire
 
 ```
 TOKEN=pat_7ktLy6Yymytokenhere23232
@@ -21,16 +21,20 @@ make
 make install
 ```
 
-Post installation 
+## Post installation 
 
+# set permission 
+```
 cd /usr/local
 groupadd freeswitch
 adduser --quiet --system --home /usr/local/freeswitch --gecos "FreeSWITCH open source softswitch" --ingroup freeswitch freeswitch --disabled-password
 chown -R freeswitch:freeswitch /usr/local/freeswitch/
 chmod -R ug=rwX,o= /usr/local/freeswitch/
 chmod -R u=rwx,g=rx /usr/local/freeswitch/bin/*
+```
 
 vim /etc/systemd/system/freeswitch.service
+
 ```
 [Service]
 ; service
