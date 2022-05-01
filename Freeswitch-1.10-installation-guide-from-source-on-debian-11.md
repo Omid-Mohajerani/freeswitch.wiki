@@ -1,4 +1,12 @@
-## Get a token from signal wire
+## Get a token from signalwire website
+
+In order to be able to download the FreeSWITCH package, you need to register at https://signalwire.com/ and go to profile
+
+![](https://raw.githubusercontent.com/Omid-Mohajerani/freeswitch/main/00-Screenshot-Freeswitch_token.png)
+
+and select personal access tokens
+
+![](https://raw.githubusercontent.com/Omid-Mohajerani/freeswitch/main/01-Screenshot-Freeswitch_token.png)
 
 ```
 TOKEN=pat_7ktLy6Yymytokenhere23232
