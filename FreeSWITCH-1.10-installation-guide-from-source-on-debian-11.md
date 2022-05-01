@@ -4,7 +4,7 @@ In order to be able to download the FreeSWITCH package, you need to register at 
 
 ![](https://raw.githubusercontent.com/Omid-Mohajerani/freeswitch/main/00-Screenshot-Freeswitch_token.png)
 
-and select personal access tokens
+and select personal access tokens and create a new token or use the current one. 
 
 ![](https://raw.githubusercontent.com/Omid-Mohajerani/freeswitch/main/01-Screenshot-Freeswitch_token.png)
 
