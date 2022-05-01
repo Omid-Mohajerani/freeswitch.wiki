@@ -8,6 +8,8 @@ and select personal access tokens and create a new token or use the current one.
 
 ![](https://raw.githubusercontent.com/Omid-Mohajerani/freeswitch/main/01-Screenshot-Freeswitch_token.png)
 
+## Download and compile FreeSWITCH source code
+
 ```
 TOKEN=pat_7ktLy6Yymytokenhere23232
 
