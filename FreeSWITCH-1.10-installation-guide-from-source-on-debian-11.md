@@ -29,6 +29,7 @@ git config pull.rebase true
 ./configure
 make
 make install
+make cd-sounds-install cd-moh-install
 ```
 
 ## Post-installation 
