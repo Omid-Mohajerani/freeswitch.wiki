@@ -131,6 +131,8 @@ systemctl enable chrony # auto start
 * [Freeswitch debian post-installation ](https://freeswitch.org/confluence/display/FREESWITCH/Debian+Post-Install+Tasks)
 * [Freeswitch systemd configuration on debian 11 ](https://github.com/traviscross/freeswitch/blob/master/debian/freeswitch-systemd.freeswitch.service)
 
+[![FreeSWITCH Installation - Part 1](https://raw.githubusercontent.com/Omid-Mohajerani/freeswitch/main/screenshots/10_FreeSWITCH_installation_part1.png)](https://www.youtube.com/watch?v=1IhLA-76l5s)
+
 
 
 
