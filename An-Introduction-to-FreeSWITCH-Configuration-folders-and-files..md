@@ -42,9 +42,12 @@ FreeSWITCH vars.xml contains some variables used throughout the system. This is 
 Notable variables defined in vars.xml include:
 
 * default_password - YOU SHOULD CHANGE THIS default_password value if you don't want to be subject to any toll fraud in the future
+![FreeSWITCH vars.xml default password](https://raw.githubusercontent.com/Omid-Mohajerani/freeswitch/main/screenshots/05_vars-xml-default-password.png)
 * outbound_caller_name - Name shown in phones when you make outbound calls.
 * outbound_caller_numbe - Number shown in phones when you make outbound calls.
+![FreeSWITCH vars.xml outbound_callerid](https://raw.githubusercontent.com/Omid-Mohajerani/freeswitch/main/screenshots/06-vars-xml-outbound_callerid.png)
 * domain  - IP address or DNS name that entries in the user directory register. This is typically FreeSWITCH itself.
+![FreeSWITCH vars.xml domain](https://raw.githubusercontent.com/Omid-Mohajerani/freeswitch/main/screenshots/07_vars-xml-domain.png)
 * external_rtp_ip and external_sip_ip - Public IP addresses of this FreeSWITCH system. Safest to use an IP address rather than DNS, in case a device can't resolve the domain.
 
 
