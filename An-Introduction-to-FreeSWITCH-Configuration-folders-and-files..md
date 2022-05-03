@@ -1,9 +1,11 @@
+## Introduction
 When we install FreeSWITCH from source by default it will be installed in /usr/local/freeswitch
 
 FreeSWITCH ships with a large number of configuration files. Today I will help to explain the various configuration files and their default contents. Most of the FreeSWITCH configuration files are formatted in XML. We will learn about XML in the late videos. When FreeSWITCH starts or when the reloadxml command is issued to the API, FreeSWITCH compiles all configuration files into one huge file that is kept in memory.
 
 log/freeswitch.xml.fsxml contains all the individual configuration files concatenated together into one huge file. When FreeSWITCH reports a configuration file error, the line number in the error message refers to this file, which can have more than 10 thousand lines.
 
+## FreeSWITCH Folder Structure
 The table below describes the Configuration Folders in the FreeSWITCH. 
    
 |       Configuration Folder       |     Description                                                             | 
