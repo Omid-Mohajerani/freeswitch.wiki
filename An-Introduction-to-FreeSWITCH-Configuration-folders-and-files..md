@@ -50,5 +50,6 @@ Notable variables defined in vars.xml include:
 ![FreeSWITCH vars.xml domain](https://raw.githubusercontent.com/Omid-Mohajerani/freeswitch/main/screenshots/07_vars-xml-domain.png)
 * external_rtp_ip and external_sip_ip - Public IP addresses of this FreeSWITCH system. Safest to use an IP address rather than DNS, in case a device can't resolve the domain.
 ![FreeSWITCH vars.xml external_rtp_ip](https://raw.githubusercontent.com/Omid-Mohajerani/freeswitch/main/screenshots/08-vars-xml-external-rtp-ip.png)
+![FreeSWITCH vars.xml external_sip_ip ](https://raw.githubusercontent.com/Omid-Mohajerani/freeswitch/main/screenshots/09-vars-xml-external-SIP-ip.png)
 
 
