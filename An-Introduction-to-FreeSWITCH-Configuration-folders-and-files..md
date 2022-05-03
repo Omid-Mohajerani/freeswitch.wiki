@@ -5,7 +5,7 @@ FreeSWITCH ships with a large number of configuration files. Today I will help t
 log/freeswitch.xml.fsxml contains all the individual configuration files concatenated together into one huge file. When FreeSWITCH reports a configuration file error, the line number in the error message refers to this file, which can have more than 10 thousand lines.
 
 |       Configuration Folder       |     Description                                     | 
-|:--------------------------------:|:---------------------------------------------------| 
+|:--------------------------------|:---------------------------------------------------| 
 |       autoload_configs           |     Triggered    | 
 |          dialplan                |     The dialplan section is where you setup all your call-routing rules.           |
 |        Directory                 |    It will hold all of the users allowed access to make calls via FreeSWITCH.  | 
