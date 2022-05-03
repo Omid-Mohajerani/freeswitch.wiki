@@ -1,4 +1,4 @@
-FreeSWITCH installation Part 1 - Youtube Video
+FreeSWITCH installation Part 1 on Youtube 
 
 [![FreeSWITCH Installation - Part 1](https://raw.githubusercontent.com/Omid-Mohajerani/freeswitch/main/screenshots/10_FreeSWITCH_installation_part1.png)](https://www.youtube.com/watch?v=1IhLA-76l5s)
 
