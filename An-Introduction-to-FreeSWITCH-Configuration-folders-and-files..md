@@ -52,4 +52,8 @@ Notable variables defined in vars.xml include:
 ![FreeSWITCH vars.xml external_rtp_ip](https://raw.githubusercontent.com/Omid-Mohajerani/freeswitch/main/screenshots/08-vars-xml-external-rtp-ip.png)
 ![FreeSWITCH vars.xml external_sip_ip ](https://raw.githubusercontent.com/Omid-Mohajerani/freeswitch/main/screenshots/09-vars-xml-external-SIP-ip.png)
 
+Notice: 
+Standard XML comments have no effect on Pre-Process commands. If you want to comment out a Pre-Process Command you can replace X-PRE-PROCESS with X-NO-PRE-PROCESS.
+
+
 
