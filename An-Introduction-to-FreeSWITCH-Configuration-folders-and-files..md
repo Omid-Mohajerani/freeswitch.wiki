@@ -18,3 +18,4 @@ The table below describes the Configuration Folders in the FreeSWITCH.
 |         chatplan                 | Here you setup routing rules for SMS and other chatting platforms.          | 
 |         ivr_menus                | IVR menu config directory.     | 
 
+![FreeSWITCH Folder and Files Structure](https://raw.githubusercontent.com/Omid-Mohajerani/freeswitch/main/screenshots/03_FreeSWITCH-Directory_structure.png)
