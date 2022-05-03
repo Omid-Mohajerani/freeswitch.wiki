@@ -1,3 +1,9 @@
+FreeSWITCH installation Part 1 - Youtube Video
+
+[![FreeSWITCH Installation - Part 1](https://raw.githubusercontent.com/Omid-Mohajerani/freeswitch/main/screenshots/10_FreeSWITCH_installation_part1.png)](https://www.youtube.com/watch?v=1IhLA-76l5s)
+
+
+
 ## Get a token from signalwire website
 
 In order to be able to download the FreeSWITCH package, you need to register at https://signalwire.com/ and go to profile
@@ -130,8 +136,6 @@ systemctl enable chrony # auto start
 * [Freeswitch installation from source ](https://freeswitch.org/confluence/display/FREESWITCH/Debian#Debian-buildfromsource)
 * [Freeswitch debian post-installation ](https://freeswitch.org/confluence/display/FREESWITCH/Debian+Post-Install+Tasks)
 * [Freeswitch systemd configuration on debian 11 ](https://github.com/traviscross/freeswitch/blob/master/debian/freeswitch-systemd.freeswitch.service)
-
-[![FreeSWITCH Installation - Part 1](https://raw.githubusercontent.com/Omid-Mohajerani/freeswitch/main/screenshots/10_FreeSWITCH_installation_part1.png)](https://www.youtube.com/watch?v=1IhLA-76l5s)
 
 
 
