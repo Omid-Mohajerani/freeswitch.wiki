@@ -34,5 +34,6 @@ freeswitch.xml is divided into multiple sections, and each section is used by a 
 * The directory defines the users that can connect to the switch (user agents).
 * The phrases section defines where FreeSWITCH can find the sound files, and if it can use any TTS engine
 
+![FreeSwitch.xml](https://raw.githubusercontent.com/Omid-Mohajerani/freeswitch/main/screenshots/04_FreeSwitch-XML.png)
 
 
