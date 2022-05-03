@@ -21,3 +21,18 @@ The table below describes the Configuration Folders in the FreeSWITCH.
 |         ivr_menus                | IVR menu config directory.     | 
 
 ![FreeSWITCH Folder and Files Structure](https://raw.githubusercontent.com/Omid-Mohajerani/freeswitch/main/screenshots/03_FreeSWITCH-Directory_structure.png)
+
+## FreeSWITCH main configuration files
+
+### freeswitch.xml
+This is the main configuration file and the only one that has a fixed name. When you start FreeSWITCH it will locate this file and process it. The default configuration of most of these files is suitable for first time users, until you become more familiar with FreeSWITCH it is advised that you leave them to their default settings.
+
+freeswitch.xml is divided into multiple sections, and each section is used by a different component in FreeSWITCH. The sections are as follows:
+
+* The configuration section has children for switch.conf and modules.conf which are used by the core, as well as a child for each module in use.
+* The dialplan section defines which action to invoke when a call arrvies to the switch.
+* The directory defines the users that can connect to the switch (user agents).
+* The phrases section defines where FreeSWITCH can find the sound files, and if it can use any TTS engine
+
+
+
