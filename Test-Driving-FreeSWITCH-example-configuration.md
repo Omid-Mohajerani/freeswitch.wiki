@@ -40,7 +40,9 @@ apt-get install uuid-runtime
 
 ![uuidgen to generate secure password](https://raw.githubusercontent.com/Omid-Mohajerani/freeswitch/main/screenshots/11_uuidgen.png)
 
+Example demo users are named by the 20 consecutive numbers 1000-1019. That is 1001, 1002...1019. Their collective password is the one we just edited in vars.xml
 
+### Configure Zoiper on a Desktop to register in FreeSWITCH 
 
 ## Reference:
 https://freeswitch.org/confluence/pages/viewpage.action?pageId=1048948
