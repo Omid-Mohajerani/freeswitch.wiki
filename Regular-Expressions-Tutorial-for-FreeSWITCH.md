@@ -1,0 +1,1 @@
+Regual Expressions are "formulas" used to describe a string of text.
