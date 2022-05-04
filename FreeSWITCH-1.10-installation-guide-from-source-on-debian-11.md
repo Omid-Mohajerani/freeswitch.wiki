@@ -1,4 +1,4 @@
-## Get a token from signalwire website
+## Get a token from SignalWire website
 
 In order to be able to download the FreeSWITCH package, you need to register at https://signalwire.com/ and go to profile
 
