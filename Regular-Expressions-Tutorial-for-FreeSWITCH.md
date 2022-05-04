@@ -18,4 +18,5 @@ To be Updated here
 The regex FreeSWITCH console command needs at least two arguments: the data to test and the pattern to match against. The arguments are separated by a | (pipe) character. The regex command will return true if the data and the pattern match, otherwise it will return false. 
 
 Reference: 
+
 https://freeswitch.org/confluence/display/FREESWITCH/Regular+Expression
