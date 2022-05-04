@@ -15,7 +15,7 @@ Here are some useful commands in FreeSWITCH Command-Line Interface:
 |:---------------------------------|:----------------------------------------------------------------------------| 
 | ... (three consecutive points)   | exit fs_cli.                                                                | 
 |         ctrl-d  or /exit                 | exit fs_cli.                                                                |
-|        fsctl shutdown            | shutdown FreeSWITCH                                                         | 
+|         shutdown            | shutdown FreeSWITCH                                                         | 
 |       hupall                     | hangup all calls                                                            | 
 |          fsctl loglevel [0-7]  or /log   | change which log messages are visualized                            | 
 |          /nolog                  | Disable logging.                                                            |
