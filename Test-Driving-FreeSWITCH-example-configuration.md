@@ -50,6 +50,14 @@ Example demo users are named by the 20 consecutive numbers 1000-1019. That is 10
 
 ## Calling various extensions in the system
 
+### 9386, Funny Prompts
+
+### 1000...1019, Phone to Phone Local Call
+
+### 5000, Calling the Demo Example IVR
+
+### 3000, Conference Call
+
 ## Reference:
 https://freeswitch.org/confluence/pages/viewpage.action?pageId=1048948
 
