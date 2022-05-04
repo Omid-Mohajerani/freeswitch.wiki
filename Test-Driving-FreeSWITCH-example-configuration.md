@@ -32,7 +32,13 @@ The first thing to do with a new installation is to change the default password 
 
 ![FreeSWITCH default password in vars.xml](https://raw.githubusercontent.com/Omid-Mohajerani/freeswitch/main/screenshots/05_vars-xml-default-password.png)
 
+In order to generate a complex password, you can use. uuid-runtime program.
 
+```
+apt-get install uuid-runtime
+```
+
+![uuidgen to generate secure password](https://raw.githubusercontent.com/Omid-Mohajerani/freeswitch/main/screenshots/11_uuidgen.png)
 
 
 
