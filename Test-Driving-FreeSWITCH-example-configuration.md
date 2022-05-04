@@ -9,6 +9,22 @@ The fs_cli program is a Command-Line Interface that allows a user to connect to 
 
 In order to run the fs_cli if you have already created bash_profile as I described [here](https://github.com/Omid-Mohajerani/freeswitch/wiki/FreeSWITCH-1.10-installation-guide-from-source-on-debian-11#set-fs_cli-bash-profile) you just need to run fs_cli command. If you have installed freeSWITCH from source fs_cli program is located in /usr/local/freeswitch/bin folder.
 
+Here are some useful commands in FreeSWITCH Command-Line Interface:
+
+|       Command                    |     Meaning.                                                                | 
+|:---------------------------------|:----------------------------------------------------------------------------| 
+| ... (three consecutive points)   | exit fs_cli.                                                                | 
+|         ctrl-d                   | exit fs_cli.                                                                |
+|        fsctl shutdown            | shutdown FreeSWITCH                                                         | 
+|       hupall                     | hangup all calls                                                            | 
+|          fsctl loglevel [0-7]  or /log   | change which log messages are visualized                            | 
+|          /nolog                  | Disable logging.                                                            |
+|        status                    | tells some basic statistics                                                 | 
+|        version               | which code base            | 
+|        show channels                 | visualize all call legs grouped by complete bridged calls (A+B)          | 
+|        help               | List available fs_cli  commands.     | 
+
+
 You will normally use a loglevel of 3: all messages categorized as "ERROR" or even more important (eg, level 2, "CRITICAL") are visualized. Many admins like to run their FreeSWITCHes at log level 4, visualizing messages starting at level "WARNING". But when you want to understand the cause of a problem or report a bug, you pump up the log level to 7, "DEBUG" and then copy and paste all that will scroll by in your terminal (or that gets written in logfile).
 
 
