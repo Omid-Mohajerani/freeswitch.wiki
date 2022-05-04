@@ -29,6 +29,7 @@ You will normally use a loglevel of 3: all messages categorized as "ERROR" or ev
 
 ## Configuring a phone to work with FreeSWITCH
 The first thing to do with a new installation is to change the default password for the demo users. The default password is 1234 and it is saved in /usr/local/freeswitch/vars.xml. Change to a complex password and run reloadxml command in fs_cli.
+
 ![FreeSWITCH default password in vars.xml](https://raw.githubusercontent.com/Omid-Mohajerani/freeswitch/main/screenshots/05_vars-xml-default-password.png)
 
 
