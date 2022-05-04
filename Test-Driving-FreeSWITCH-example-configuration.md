@@ -27,7 +27,7 @@ Here are some useful commands in FreeSWITCH Command-Line Interface:
 
 You will normally use a loglevel of 3: all messages categorized as "ERROR" or even more important (eg, level 2, "CRITICAL") are visualized. Many admins like to run their FreeSWITCHes at log level 4, visualizing messages starting at level "WARNING". But when you want to understand the cause of a problem or report a bug, you pump up the log level to 7, "DEBUG" and then copy and paste all that will scroll by in your terminal (or that gets written in logfile).
 
-
+## Configuring a phone to work with FreeSWITCH
 
 
 
