@@ -15,9 +15,12 @@ In dialplan regexes are used to define the "expression" criterion of the "condit
 
 |       Character                  | Matches                     |
 |:--------------------------------:|:----------------------------|
+|      ^                           |   asserts position at start of a line |
+|       $                          |   asserts position at the end of a line |
 |         \d                       | matches a digit (equivalent to [0-9])                   |                                              
 |         \D                       | matches any character that's not a digit (equivalent to [^0-9])   |
 |         .                        | matches any character (except for line terminators)               | 
+|       (xyz\|ABC)                  | xyz or ABC         | 
 |        [xyz]                     | xyz matches a single character in the list xyz (case sensitive)               | 
 |        [0-9]                     |  0 to 9              | 
 |         {m}                      | matches the previous token exactly m times               |
@@ -25,8 +28,7 @@ In dialplan regexes are used to define the "expression" criterion of the "condit
 |          *                       | matches the previous token between zero and unlimited times    | 
 |          +                       | matches the previous token between one and unlimited times     | 
 |          ?                       | matches the previous token between zero and one times (Optional Character)          | 
-|        ^...$                     | Starts and Ends             | 
-|       (xyz\|ABC)                  | xyz or ABC         | 
+
 
 Examples:
 
