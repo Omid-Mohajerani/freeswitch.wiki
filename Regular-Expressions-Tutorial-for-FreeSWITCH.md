@@ -30,6 +30,8 @@ In dialplan regexes are used to define the "expression" criterion of the "condit
 
 Examples:
 
+|example|description|
+|:------|:----------|
 |^\d\D{3}$|^ asserts position at start of a line
 \d matches a digit (equivalent to [0-9]
 \D matches any character that's not a digit (equivalent to [^0-9])
