@@ -26,7 +26,7 @@ In dialplan regexes are used to define the "expression" criterion of the "condit
 |          +                       | matches the previous token between one and unlimited times     | 
 |          ?                       | matches the previous token between zero and one times (Optional Character)          | 
 |        ^...$                     | Starts and Ends             | 
-|       (xyz|ABC)                  | xyz or ABC         | 
+|       (xyz\|ABC)                  | xyz or ABC         | 
 
 Examples:
 
