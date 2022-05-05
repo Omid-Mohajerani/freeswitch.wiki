@@ -28,6 +28,12 @@ In dialplan regexes are used to define the "expression" criterion of the "condit
 |        ^...$                     | Starts and Ends             | 
 |       (abc\|def)                  | Matches abc or def         | 
 
+Examples:
+
+| Regualar Expression    | Matches        | Not Maches            |
+|:-----------------------|:---------------|:----------------------|
+|^\d\d\d\d$              | 1234 or 9999 or 5834 etc | A823 or 923 or ABCD | 
+
 You can check regular expression online here: https://regex101.com/
 
 The regex FreeSWITCH console command needs at least two arguments: the data to test and the pattern to match against. The arguments are separated by a | (pipe) character. The regex command will return true if the data and the pattern match, otherwise it will return false. 
