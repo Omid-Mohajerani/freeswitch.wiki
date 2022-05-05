@@ -67,6 +67,17 @@ Example demo users are named by the 20 consecutive numbers 1000-1019. That is 10
 
 ### 5000, Calling the Demo Example IVR
 
+```
+    <!-- a sample IVR  -->
+    <extension name="ivr_demo">
+      <condition field="destination_number" expression="^5000$">
+        <action application="answer"/>
+        <action application="sleep" data="2000"/>
+        <action application="ivr" data="demo_ivr"/>
+      </condition>
+    </extension>
+```
+
 ### 3000, Conference Call
 
 ## Reference:
