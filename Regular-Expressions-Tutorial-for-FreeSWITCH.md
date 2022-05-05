@@ -30,9 +30,12 @@ In dialplan regexes are used to define the "expression" criterion of the "condit
 
 Examples:
 
-| Regualar Expression    | Matches        | Not Maches            |
-|:-----------------------|:---------------|:----------------------|
-|^\d\d\d\d$              | 1234 or 9999 or 5834 etc | A823 or 923 or ABCD | 
+|^\d\D{3}$|^ asserts position at start of a line
+\d matches a digit (equivalent to [0-9]
+\D matches any character that's not a digit (equivalent to [^0-9])
+{3} matches the previous token exactly 3 times
+$ asserts position at the end of a line
+|
 
 You can check regular expression online here: https://regex101.com/
 
