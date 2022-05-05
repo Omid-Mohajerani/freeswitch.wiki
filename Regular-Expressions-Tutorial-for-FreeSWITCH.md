@@ -30,10 +30,10 @@ In dialplan regexes are used to define the "expression" criterion of the "condit
 
 Examples:
 
-|example|description|
-|:------|:----------|
-|^\d\D{3}$|^ asserts position at start of a line <br />  \d matches a digit (equivalent to [0-9] <br />  \D matches any character that's not a digit (equivalent to [^0-9]) <br />  {3} matches the previous token exactly 3 times <br />  $ asserts position at the end of a line\n |
-|       |    |         
+|example|description| Example |
+|:------|:----------|:---------|
+|^\d\D{3}$|^ asserts position at start of a line <br />  \d matches a digit (equivalent to [0-9] <br />  \D matches any character that's not a digit (equivalent to [^0-9]) <br />  {3} matches the previous token exactly 3 times <br />  $ asserts position at the end of a line\n | 1ABC |
+        
 
 
 You can check regular expression online here: https://regex101.com/
