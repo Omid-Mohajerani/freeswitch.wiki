@@ -15,18 +15,18 @@ In dialplan regexes are used to define the "expression" criterion of the "condit
 
 |       Character                  | Matches                     |
 |:--------------------------------:|:----------------------------|
-|         \d                       | Matches digits: [0-9]                   |                                              
-|         \D                       | Matches non-digits: [^\d]     |
-|         .                        | Any Character               | 
-|        [abc]                     | Only a,b or c               | 
-|        [0-9]                     | Numbers 0 to 9              | 
-|         {m}                      | m Repetitions               |
-|        {m,n}                     | m to n Repetitions          | 
-|          *                       | Zero or more repetitions    | 
-|          +                       | One or more repetitions     | 
-|          ?                       | Optional Character          | 
+|         \d                       | matches a digit (equivalent to [0-9])                   |                                              
+|         \D                       | matches any character that's not a digit (equivalent to [^0-9])   |
+|         .                        | matches any character (except for line terminators)               | 
+|        [xyz]                     | xyz matches a single character in the list xyz (case sensitive)               | 
+|        [0-9]                     |  0 to 9              | 
+|         {m}                      | matches the previous token exactly m times               |
+|        {m,n}                     | matches the previous token between m and n times          | 
+|          *                       | matches the previous token between zero and unlimited times    | 
+|          +                       | matches the previous token between one and unlimited times     | 
+|          ?                       | matches the previous token between zero and one times (Optional Character)          | 
 |        ^...$                     | Starts and Ends             | 
-|       (abc\|def)                  | Matches abc or def         | 
+|       (xyz|ABC)                  | xyz or ABC         | 
 
 Examples:
 
