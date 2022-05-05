@@ -14,7 +14,7 @@ In dialplan regexes are used to define the "expression" criterion of the "condit
 ```
 
 |       Character                  | Matches                     | 
-|:---------------------------------|:----------------------------| 
+|:--------------------------------:|:----------------------------| 
 |         \d                       | Any Digit                   | 
 |         \D                       | Any Non-digit character     |
 |         .                        | Any Character               | 
