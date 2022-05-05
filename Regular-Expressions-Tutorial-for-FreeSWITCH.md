@@ -13,20 +13,20 @@ In dialplan regexes are used to define the "expression" criterion of the "condit
   </extension>
 ```
 
-|       Character                  | Matches                     | 
-|:--------------------------------:|:----------------------------| 
-|         \d                       | Any Digit                   | 
-|         \D                       | Any Non-digit character     |
-|         .                        | Any Character               | 
-|        [abc]                     | Only a,b or c               | 
-|        [0-9]                     | Numbers 0 to 9              | 
-|         {m}                      | m Repetitions               |
-|        {m,n}                     | m to n Repetitions          | 
-|          *                       | Zero or more repetitions    | 
-|          +                       | One or more repetitions     | 
-|          ?                       | Optional Character          |
-|        ^...$                     | Starts and Ends             |
-|       (abc\|def)                  | Matches abc or def          | 
+|       Character                  | Matches                     |Example                 |
+|:--------------------------------:|:----------------------------|:----------------------------------------------| 
+|         \d                       | Any Digit                   |                                               |
+|         \D                       | Any Non-digit character     |".ar" => The car parked in the garage.         |
+|         .                        | Any Character               | |
+|        [abc]                     | Only a,b or c               | |
+|        [0-9]                     | Numbers 0 to 9              | |
+|         {m}                      | m Repetitions               ||
+|        {m,n}                     | m to n Repetitions          | |
+|          *                       | Zero or more repetitions    | |
+|          +                       | One or more repetitions     | |
+|          ?                       | Optional Character          | |
+|        ^...$                     | Starts and Ends             | |
+|       (abc\|def)                  | Matches abc or def          | |
 
 The regex FreeSWITCH console command needs at least two arguments: the data to test and the pattern to match against. The arguments are separated by a | (pipe) character. The regex command will return true if the data and the pattern match, otherwise it will return false. 
 
