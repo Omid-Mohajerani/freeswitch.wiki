@@ -52,6 +52,17 @@ Example demo users are named by the 20 consecutive numbers 1000-1019. That is 10
 
 ### 9386, Funny Prompts
 
+```
+    <extension name="laugh break">
+      <condition field="destination_number" expression="^9386$">
+        <action application="answer"/>
+        <action application="sleep" data="1500"/>
+        <action application="playback" data="phrase:funny_prompts"/>
+        <action application="hangup"/>
+      </condition>
+    </extension>
+```
+
 ### 1000...1019, Phone to Phone Local Call
 
 ### 5000, Calling the Demo Example IVR
