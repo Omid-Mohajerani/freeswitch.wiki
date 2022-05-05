@@ -32,7 +32,7 @@ Examples:
 
 |example|description|
 |:------|:----------|
-|^\d\D{3}$|^ asserts position at start of a line   \D matches any character that's not a digit (equivalent to [^0-9]) {3} matches the previous token exactly 3 times $ asserts position at the end of a line\n |
+|^\d\D{3}$|^ asserts position at start of a line <br />  \D matches any character that's not a digit (equivalent to [^0-9]) {3} matches the previous token exactly 3 times $ asserts position at the end of a line\n |
 |       |   \d matches a digit (equivalent to [0-9] |         
 
 
