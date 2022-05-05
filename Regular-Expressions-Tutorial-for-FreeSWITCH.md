@@ -13,20 +13,20 @@ In dialplan regexes are used to define the "expression" criterion of the "condit
   </extension>
 ```
 
-|       Character                  | Matches                     |Example                 |
-|:--------------------------------:|:----------------------------|:----------------------------------------------| 
-|         \d                       | Any Digit                   |                                               |
-|         \D                       | Any Non-digit character     |".ar" => The car parked in the garage.         |
-|         .                        | Any Character               | |
-|        [abc]                     | Only a,b or c               | |
-|        [0-9]                     | Numbers 0 to 9              | |
-|         {m}                      | m Repetitions               ||
-|        {m,n}                     | m to n Repetitions          | |
-|          *                       | Zero or more repetitions    | |
-|          +                       | One or more repetitions     | |
-|          ?                       | Optional Character          | |
-|        ^...$                     | Starts and Ends             | |
-|       (abc\|def)                  | Matches abc or def          | |
+|       Character                  | Matches                     |
+|:--------------------------------:|:----------------------------|
+|         \d                       | Any Digit                   |                                              
+|         \D                       | Any Non-digit character     |
+|         .                        | Any Character               | 
+|        [abc]                     | Only a,b or c               | 
+|        [0-9]                     | Numbers 0 to 9              | 
+|         {m}                      | m Repetitions               |
+|        {m,n}                     | m to n Repetitions          | 
+|          *                       | Zero or more repetitions    | 
+|          +                       | One or more repetitions     | 
+|          ?                       | Optional Character          | 
+|        ^...$                     | Starts and Ends             | 
+|       (abc\|def)                  | Matches abc or def         | 
 
 You can check regular expression online here: https://regex101.com/
 
