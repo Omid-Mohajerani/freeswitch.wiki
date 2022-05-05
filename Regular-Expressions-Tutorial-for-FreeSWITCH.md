@@ -15,8 +15,8 @@ In dialplan regexes are used to define the "expression" criterion of the "condit
 
 |       Character                  | Matches                     |
 |:--------------------------------:|:----------------------------|
-|         \d                       | Any Digit                   |                                              
-|         \D                       | Any Non-digit character     |
+|         \d                       | Matches digits: [0-9]                   |                                              
+|         \D                       | Matches non-digits: [^\d]     |
 |         .                        | Any Character               | 
 |        [abc]                     | Only a,b or c               | 
 |        [0-9]                     | Numbers 0 to 9              | 
