@@ -35,7 +35,7 @@ https://github.com/Omid-Mohajerani/freeswitch/tree/main/FreeSWITCH/conf/director
 └── default.xml
 ```
 
-User Directory has this schema: 
+## User Directory has this schema: 
 
 ```XML
 <section name="directory">
@@ -59,4 +59,18 @@ User Directory has this schema:
 * each "groups" contains one or more "group" items.
 * Each "group" contains the "users" item, which contains one or more "user" item.
 * The "user" item contains the "params" item, which contains one or more "param" items. 
+
+the only required XML items are "domain" and "user"
+
+```XML
+<section name="directory">
+  <domain name="mydomain.com">
+    <user id="1001">
+      <params>
+        <param name="password" value="1234"/>
+      </params>
+    </user>
+   </domain>
+</section>
+```
 
