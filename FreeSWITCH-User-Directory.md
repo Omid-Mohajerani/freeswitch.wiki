@@ -73,4 +73,6 @@ https://github.com/Omid-Mohajerani/freeswitch/tree/main/FreeSWITCH/conf/director
    </domain>
 </section>
 ```
+## default.xml
 
+After a fresh install, out of the box, you'll find the "directory" main XML file located at /usr/local/freeswitch/conf/directory/default.xml That main file will then include many other files.
