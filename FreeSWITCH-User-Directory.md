@@ -141,9 +141,13 @@ After a fresh install, out of the box, you'll find the "directory" main XML file
   </domain>
 </include>
 ```
-***
-```
- <domain name="$${domain}">
-```
 In SIP and in Verto, addresses are in the form "userid@domain", very much like in email. We can have multiple "domain" items, they would be added after the closing </domain> XML tag
 
+```XML
+ <domain name="$${domain}">
+```
+The "param" named "dial-string" defines the way the user will be reached, both the protocol(s) (sip and verto, in this case) to be used, and the specific addresses to send the call(s).As you can see, it sets both a sip and a verto address, actually using internal APIs to know whether the user is registered in those protocols, and if it is registered, at which addresses.
+
+```XML
+ <param name="dial-string" value="{^^:sip_invite_domain=${dialed_domain}:presence_id=${dialed_user}@${dialed_domain}}${sofia_contact(*/${dialed_user}@${dialed_domain})},${verto_contact(${dialed_user}@${dialed_domain})}"/>
+```
