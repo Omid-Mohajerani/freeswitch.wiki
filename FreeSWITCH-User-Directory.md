@@ -155,3 +155,13 @@ Then there is another param, to allow the verto protocol to interact with proced
 ```XML
   <param name="jsonrpc-allowed-methods" value="verto"/>
 ```
+Then, we have a container of "variables" that will be created or set for users in this domain. Here we set many useful defaults, to be overridden both in dialplan and/or in the user or group definitions.
+
+Then the "groups" container, and its "group" items. One of those "group" items is named "default", and inside it we can find a "users" container that includes all the XML files in the default/ subdirectory (relative to the User Directory location, eg: /usr/local/freeswitch/conf/directory/default/*.xml ). Those XML files would reasonably contain XML snippets defining "user" items.
+```XML
+<group name="default">
+ <users>
+  <X-PRE-PROCESS cmd="include" data="default/*.xml"/>
+ </users>
+</group>
+```
