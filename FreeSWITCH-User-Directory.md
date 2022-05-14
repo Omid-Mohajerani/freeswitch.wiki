@@ -271,3 +271,6 @@ The following table lists each variable and what it is used for:
 |       outbound_caller_id_name             | Caller ID name sent to provider on outbound calls        | 
 |       outbound_caller_id_number               |Caller ID number sent to provider on outbound calls           | 
 |        callgroup               | Arbitrary value that can be used in dialplan or CDR          | 
+
+
+Reference: https://www.packtpub.com/product/freeswitch-1-8/9781785889134
