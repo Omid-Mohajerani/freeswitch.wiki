@@ -141,3 +141,9 @@ After a fresh install, out of the box, you'll find the "directory" main XML file
   </domain>
 </include>
 ```
+***
+```
+ <domain name="$${domain}">
+```
+In SIP and in Verto, addresses are in the form "userid@domain", very much like in email. We can have multiple "domain" items, they would be added after the closing </domain> XML tag
+
