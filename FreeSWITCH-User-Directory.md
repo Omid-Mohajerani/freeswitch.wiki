@@ -60,7 +60,7 @@ https://github.com/Omid-Mohajerani/freeswitch/tree/main/FreeSWITCH/conf/director
 * Each "group" contains the "users" item, which contains one or more "user" item.
 * The "user" item contains the "params" item, which contains one or more "param" items. 
 
-the only required XML items are "domain" and "user"
+**the only required XML items are "domain" and "user"**
 
 ```XML
 <section name="directory">
