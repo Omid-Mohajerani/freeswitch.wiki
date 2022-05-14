@@ -229,3 +229,18 @@ Located by default in  /usr/local/freeswitch/conf/directory/default/ folder when
   </user>
 </include>
 ```
+At the beginning, inside the very same "user" tag, is declared the "id" of the user (this is the same "id" that will be looked upon by the "pointer" kind of "user" item we saw in previous section).
+
+```XML
+<user id="1000">
+```
+Inside the "user" container item, in this example we find both a "params" and a "variables" container item.
+Inside the "params" container there are "param" items that define the parameters that belongs exclusively to this user. Possibly those "param" items override the ones set in the "domain" container, or in the "group" container. 
+
+```XML
+   <params>
+     <param name="password" value="$${default_password}"/>
+     <param name="vm-password" value="1000"/>
+   </params>
+```
+
