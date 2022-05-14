@@ -44,9 +44,7 @@ Example demo users are named by the 20 consecutive numbers 1000-1019. That is 10
 
 ### Configure Zoiper on a Desktop to register in FreeSWITCH 
 
-### Configure a Yealink SIP "real" phone
-
-### Configure Zoiper on IOS phone to register in FreeSWITCH
+TO Be updated
 
 ## Calling various extensions in the system
 
