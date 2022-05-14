@@ -35,7 +35,7 @@ https://github.com/Omid-Mohajerani/freeswitch/tree/main/FreeSWITCH/conf/director
 └── default.xml
 ```
 
-## User Directory has this schema: 
+## User Directory schema
 
 ```XML
 <section name="directory">
