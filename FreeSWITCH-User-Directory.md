@@ -1,0 +1,33 @@
+The User Directory is an XML document that is accessed by FreeSWITCH and all of its modules whenever they need to know about users' attributes. 
+It is in the User Directory that the user's password, which groups (if any) the user belongs to, various and arbitrary variables and parameters related to the user or to the group, and so on are defined.
+
+FreeSwitch default Directory contains default.xml and sample configuration in the default folder
+
+.
+├── default
+│   ├── 1000.xml
+│   ├── 1001.xml
+│   ├── 1002.xml
+│   ├── 1003.xml
+│   ├── 1004.xml
+│   ├── 1005.xml
+│   ├── 1006.xml
+│   ├── 1007.xml
+│   ├── 1008.xml
+│   ├── 1009.xml
+│   ├── 1010.xml
+│   ├── 1011.xml
+│   ├── 1012.xml
+│   ├── 1013.xml
+│   ├── 1014.xml
+│   ├── 1015.xml
+│   ├── 1016.xml
+│   ├── 1017.xml
+│   ├── 1018.xml
+│   ├── 1019.xml
+│   ├── brian.xml
+│   ├── default.xml
+│   ├── example.com.xml
+│   └── skinny-example.xml
+└── default.xml
+
