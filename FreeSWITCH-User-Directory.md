@@ -273,4 +273,6 @@ The following table lists each variable and what it is used for:
 |        callgroup               | Arbitrary value that can be used in dialplan or CDR          | 
 
 
-Reference: https://www.packtpub.com/product/freeswitch-1-8/9781785889134
+***
+
+**Reference:** https://www.packtpub.com/product/freeswitch-1-8/9781785889134
