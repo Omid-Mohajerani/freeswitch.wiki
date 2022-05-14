@@ -3,6 +3,7 @@ It is in the User Directory that the user's password, which groups (if any) the 
 
 FreeSwitch default Directory contains default.xml and sample configuration in the default folder
 
+```
 .
 ├── default
 │   ├── 1000.xml
@@ -30,4 +31,5 @@ FreeSwitch default Directory contains default.xml and sample configuration in th
 │   ├── example.com.xml
 │   └── skinny-example.xml
 └── default.xml
+```
 
