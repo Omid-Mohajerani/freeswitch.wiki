@@ -35,3 +35,20 @@ https://github.com/Omid-Mohajerani/freeswitch/tree/main/FreeSWITCH/conf/director
 └── default.xml
 ```
 
+```XML
+<section name="directory">
+  <domain name="mydomain.com">
+    <groups>
+      <group name ="sales">
+        <users>
+          <user id="1001">
+            <params>
+              <param name="password" value="1234"/>
+            </params>
+          </user>
+        </users>
+      </group>
+    </groups>
+  </domain>
+</section>
+```
