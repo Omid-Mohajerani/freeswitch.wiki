@@ -259,3 +259,4 @@ Also, you may want to set your own variables. There are some already set in the 
       <variable name="callgroup" value="techsupport"/>
     </variables>
 ```
+The following table lists each variable and what it is used for:
