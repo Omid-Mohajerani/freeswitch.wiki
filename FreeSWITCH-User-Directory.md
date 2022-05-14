@@ -260,3 +260,14 @@ Also, you may want to set your own variables. There are some already set in the 
     </variables>
 ```
 The following table lists each variable and what it is used for:
+
+|       Variable                   |     Purpose.                                                                | 
+|:---------------------------------|:----------------------------------------------------------------------------| 
+|       toll_allow                 | Specifies which types of calls the user can make                            |                                   
+|        accountcode                  | Arbitrary value that shows up in CDR data        |
+|         user_context                | The dialplan context that is used when this person makes a call | 
+|          effective_caller_id_name         | Caller ID name displayed on called party's phone when calling another registered user                                         | 
+|        effective_caller_id_number                      | Caller ID number displayed on called party's phone when calling another registered user        | 
+|       outbound_caller_id_name             | Caller ID name sent to provider on outbound calls        | 
+|       outbound_caller_id_number               |Caller ID number sent to provider on outbound calls           | 
+|        callgroup               | Arbitrary value that can be used in dialplan or CDR          | 
