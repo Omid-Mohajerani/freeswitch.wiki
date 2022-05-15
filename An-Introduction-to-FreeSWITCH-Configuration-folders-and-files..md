@@ -1,4 +1,3 @@
-## [Learn FreeSWITCH (Part3)-FreeSWITCH Configuration Files and Folders](https://www.youtube.com/watch?v=QcqsKctGuEc)
 
 [![Learn FreeSWITCH (Part3)- FreeSWITCH Configuration Files and Folders](https://raw.githubusercontent.com/Omid-Mohajerani/freeswitch/main/screenshots/12_LearnFreeSWITCH_part3.jpg)](https://www.youtube.com/watch?v=QcqsKctGuEc)
 
