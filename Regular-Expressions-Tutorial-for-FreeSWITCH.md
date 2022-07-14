@@ -35,10 +35,18 @@ Examples:
 |example|description| Example |
 |:------|:----------|:---------|
 |^\d\D{3}$|^ asserts position at start of a line <br />  \d matches a digit (equivalent to [0-9] <br />  \D matches any character that's not a digit (equivalent to [^0-9]) <br />  {3} matches the previous token exactly 3 times <br />  $ asserts position at the end of a line\n | 1ABC |
-        
+
+|example|description| Example |
+|:------|:----------|:---------|
+|^601\d{8,9}?$|^ ^ asserts position at start of a line <br />
+601 matches the characters 601 literally (case sensitive) <br />
+\d matches a digit (equivalent to [0-9])<br />
+{8,9} matches the previous token between 8 and 9 times <br />
+$ asserts position at the end of a line   $ asserts position at the end of a line\n | 1ABC |        
 
 
-You can check regular expression online here: https://regex101.com/
+
+You can check regular expressions online here: https://regex101.com/
 
 The regex FreeSWITCH console command needs at least two arguments: the data to test and the pattern to match against. The arguments are separated by a | (pipe) character. The regex command will return true if the data and the pattern match, otherwise it will return false. 
 
