@@ -38,7 +38,7 @@ Examples:
 
 |example|description| Example |
 |:------|:----------|:---------|
-|^601\d{8,9}$|^ ^ asserts position at start of a line <br /> 601 matches the characters 601 literally (case sensitive) <br /> \d matches a digit (equivalent to [0-9])<br /> {8,9} matches the previous token between 8 and 9 times <br />$ asserts position at the end of a line \n | 1ABC |        
+|^601\d{8,9}$|^ ^ asserts position at start of a line <br /> 601 matches the characters 601 literally (case sensitive) <br /> \d matches a digit (equivalent to [0-9])<br /> {8,9} matches the previous token between 8 and 9 times <br />$ asserts position at the end of a line  | 1ABC |        
 
 
 
