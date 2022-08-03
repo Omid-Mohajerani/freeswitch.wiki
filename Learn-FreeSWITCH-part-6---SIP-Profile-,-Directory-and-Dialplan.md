@@ -1,3 +1,4 @@
+## Defining a SIP profile in FreeSWITCH: 
 vim /etc/freeswitch/sip_profiles/omid.xml
 
 ```XML
@@ -16,6 +17,8 @@ vim /etc/freeswitch/sip_profiles/omid.xml
 </profile>
 
 ```
+
+## Starting a SIP profile in FreeSWITCH:
 
 ```
 fs_cli
