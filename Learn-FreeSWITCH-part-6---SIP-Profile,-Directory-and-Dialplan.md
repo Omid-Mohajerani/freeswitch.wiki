@@ -37,3 +37,53 @@ We can check if the server is listening on the port specified in the omid.xml si
 netstats -na | grep 5070
 ```
 ![](https://github.com/Omid-Mohajerani/freeswitch/blob/main/screenshots/Learn_FreeSWITCH_part6_02_netstats.png?raw=true)
+
+***
+
+## Defining Users in FreeSWITCH
+
+vim /etc/freeswitch/directory/company-a.xml
+
+```XML
+<include>
+        <domain name="company-a.omid.blog">
+    <params>
+      <param name="dial-string" value="{^^:sip_invite_domain=${dialed_domain}:presence_id=${dialed_user}@${dialed_domain}}${sofia_contact(*/${dialed_user}@${dialed_domain})},${verto_contact(${dialed_user}@${dialed_domain})}"/>
+      <param name="jsonrpc-allowed-methods" value="verto"/>
+    </params>
+
+    <variables>
+      <variable name="record_stereo" value="true"/>
+      <variable name="default_gateway" value="$${default_provider}"/>
+      <variable name="default_areacode" value="$${default_areacode}"/>
+      <variable name="transfer_fallback_extension" value="operator"/>
+    </variables>
+
+    <groups>
+      <group name="company-a">
+        <users>
+          <X-PRE-PROCESS cmd="include" data="company-a/*.xml"/>
+        </users>
+      </group>
+      </groups>
+  </domain>
+</include>
+```
+
+mkdir /etc/freeswitch/directory/company-a
+
+vim /etc/freeswitch/direcotry/company-a/1000.xml
+
+```XML
+<include>
+  <user id="1000">
+    <params>
+      <param name="password" value="abc.1000"/>
+    </params>
+    <variables>
+      <variable name="user_context" value="company-a"/>
+    </variables>
+  </user>
+</include
+```
+
