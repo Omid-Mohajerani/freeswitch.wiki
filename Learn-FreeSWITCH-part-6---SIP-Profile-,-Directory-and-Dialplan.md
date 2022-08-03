@@ -16,3 +16,10 @@ vim /etc/freeswitch/sip_profiles/omid.xml
 </profile>
 
 ```
+
+```
+fs_cli
+```
+```
+sofia profile omid start
+```
