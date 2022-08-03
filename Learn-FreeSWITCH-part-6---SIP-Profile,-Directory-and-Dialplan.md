@@ -29,7 +29,7 @@ sofia profile omid start
 ```
 ![](https://github.com/Omid-Mohajerani/freeswitch/blob/main/screenshots/Learn_FreeSWITCH_part6_01_start_sip_profile.png?raw=true)
 
-Check with Netstats
+## Checking if profile is running
 
 We can check if the server is listening on the port specified in the omid.xml sip profile by netstats command
 
