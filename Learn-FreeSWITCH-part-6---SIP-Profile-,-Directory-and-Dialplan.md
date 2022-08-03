@@ -17,6 +17,7 @@ vim /etc/freeswitch/sip_profiles/omid.xml
 </profile>
 
 ```
+Note: Change the IP address to the IP address of your server
 
 ## Starting a SIP profile in FreeSWITCH:
 
