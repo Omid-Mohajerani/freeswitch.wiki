@@ -1,6 +1,6 @@
 vim /etc/freeswitch/sip_profiles/omid.xml
 
-```
+```XML
 <profile name="omid">
         <aliases></aliases>
         <domains>
