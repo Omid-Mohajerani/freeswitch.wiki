@@ -109,3 +109,20 @@ vim /etc/freeswitch/directory/company-a/1001.xml
 </include>
 ```
 
+***
+
+## DialPlan for company-a
+
+```XML
+<?xml version="1.0" encoding="utf-8"?>
+<include>
+  <context name="company-a">
+           <extension name="hello_world">
+             <condition field ="destination_number" expression "^(123456)$">
+                     <action application="log" data="------ ${caller_id_number} from Comapny A called  ${destination_number}  ------"/>
+                     <action application="playback" data="misc/misc-fss_contact_us.wav"/>
+             </condition>
+            </extension>
+   </context>
+</include>
+```
