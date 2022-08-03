@@ -1,0 +1,18 @@
+vim /etc/freeswitch/sip_profiles/omid.xml
+
+```
+<profile name="omid">
+        <aliases></aliases>
+        <domains>
+                <domain name="all" alias="true" parse="false"/>
+        </domains>
+        <settings>
+                <param name="sip-ip" value="139.59.210.202"/>
+                <param name="rtp-ip" value="139.59.210.202"/>
+                <param name="sip-port" value="5070"/>
+                <param name="context" value="public"/>
+                <param name="auth-calls" value="true"/>
+        </settings>
+</profile>
+
+```
