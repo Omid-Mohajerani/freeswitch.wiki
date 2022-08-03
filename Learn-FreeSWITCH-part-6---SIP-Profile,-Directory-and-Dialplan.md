@@ -27,3 +27,4 @@ fs_cli
 ```
 sofia profile omid start
 ```
+![](https://github.com/Omid-Mohajerani/freeswitch/blob/main/screenshots/Learn_FreeSWITCH_part6_01_start_sip_profile.png?raw=true)
