@@ -61,7 +61,7 @@ vim /etc/freeswitch/autoload_configs/acl.conf.xml
 
   </network-lists>
 </configuration>
-```XML
+```
 
 ***
 
