@@ -1,6 +1,6 @@
 PowerPoint: https://github.com/Omid-Mohajerani/freeswitch/blob/main/Slides/Freeswitch_training_part7_gateways.pptx
 
-Video on Youtube: 
+Video on Youtube: https://www.youtube.com/watch?v=JaLZQy-r5SE
 
 ## Add gateway and ACL tags in SIP profile
 vim /etc/freeswitch/sip_profiles/omid.xml
