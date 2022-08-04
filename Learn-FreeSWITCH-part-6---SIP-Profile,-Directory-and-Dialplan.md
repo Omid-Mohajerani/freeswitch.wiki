@@ -1,3 +1,5 @@
+**Video on Youtube:**  https://www.youtube.com/watch?v=nSj1htnz4vE
+
 ## Defining a SIP profile in FreeSWITCH: 
 vim /etc/freeswitch/sip_profiles/omid.xml
 
