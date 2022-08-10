@@ -25,3 +25,25 @@ By using commas to separate the addresses, bridge will dial them simultaneously.
   </condition>
  </extension>
 ```
+## Dial multiple contacts one at a time
+Multiple endpoints sequential -- no limit to failover number. Using pipes, it'll dial one at a time.
+```XML
+ <extension name="Bridge multiple at once">
+  <condition field="destination_number" expression="^1231003$">
+    <action application="bridge" data="sofia/gateway/signalwire/+60171212334,sofia/gateway/SignalWire2/+60171212335"/>
+  </condition>
+</extension>
+```
+## Implementing Failover
+Failover for your outbound gateway is easy to implement at bridge time using the | separator.
+```XML
+    <extension name="PSTN with failover">
+     <condition field="destination_number" expression="^(60175649736)$">
+      <action application="bridge" data="sofia/gateway/signalwire/+$1|sofia/gateway/telnyx/+$1"/>
+     </condition>
+    </extension>
+```
+
+
+
+
