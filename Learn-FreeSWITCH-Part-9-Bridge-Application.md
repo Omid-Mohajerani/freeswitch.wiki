@@ -43,6 +43,18 @@ Failover for your outbound gateway is easy to implement at bridge time using the
      </condition>
     </extension>
 ```
+## TimeOut
+The maximum number of seconds to wait for an answer state from a remote endpoint.
+```XML
+ <extension name="Brige Call to a User">
+  <condition field="destination_number" expression="^1000$">
+    <action application="set" data="call_timeout=10"/>
+    <action application="bridge" data="user/1000@company-a.omid.blog"/>
+     <action application="hangup" data="NO_ANSWER"/>
+  </condition>
+ </extension>
+```
+
 
 
 
