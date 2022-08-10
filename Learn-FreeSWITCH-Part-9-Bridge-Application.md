@@ -17,3 +17,11 @@ Learn FreeSWITCH - Part 9 - Bridge Application
  </extension>
 ```
 ## Dial multiple contacts all at once
+By using commas to separate the addresses, bridge will dial them simultaneously. no limit to concurrency, first one to answer wins.
+```XML
+ <extension name="Dial Multiple Contacts at once">
+  <condition field="destination_number" expression="^10000$">
+   <action application="bridge" data="user/1001@company-a.omid.blog,user/1002@company-a.omid.blog"/>
+  </condition>
+ </extension>
+```
