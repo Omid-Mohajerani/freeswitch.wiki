@@ -54,8 +54,25 @@ The maximum number of seconds to wait for an answer state from a remote endpoint
   </condition>
  </extension>
 ```
+Timeout calculates from invite packet to cancel packet.
 
+![](https://github.com/Omid-Mohajerani/freeswitch/blob/main/screenshots/Learn_FreeSWITCH_Part9_01.png?raw=true)
 
-
-
+## Group
+The group special channel will dynamically create a dial string to reach all endpoints defined as part of a group in the directory.
+```XML
+ <extension name="Dial TechSupport Group">
+  <condition field="destination_number" expression="^30000$">
+   <action application="bridge" data="group/techsupporsupport@company-a.omid.blog"/>
+  </condition>
+ </extension>
+```
+Or
+```XML
+ <extension name="Dial TechSupport Group">
+  <condition field="destination_number" expression="^40000$">
+   <action application="bridge" data="${group_call(techsupport@company-a.omid.blog)}"/>
+  </condition>
+ </extension>
+```
 
