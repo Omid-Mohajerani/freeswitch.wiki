@@ -85,4 +85,16 @@ You may want to simulate ringback to your internal users while you dial a provid
     </condition>
    </extension>
 ```
+## Setting Outgoing CallerID
+```XML
+  <extension name="pstn">
+    <condition field="destination_number" expression="^(60175649736)$">
+     <action application="set" data="effective_caller_id_name=Omid Mohajerani"/>
+     <action application="set" data="effective_caller_id_number=+12062108909"/>
+     <action application="bridge" data="sofia/gateway/signalwire/+$1"/>
+    </condition>
+   </extension>
+```
+
+
 
