@@ -75,4 +75,14 @@ Or
   </condition>
  </extension>
 ```
+## Sending Ring Back
+You may want to simulate ringback to your internal users while you dial a provider, or you may need to force a ringback back upstream when you are dialing multiple extensions.
+```XML
+   <extension name="pstn">
+    <condition field="destination_number" expression="^(60175649736)$">
+     <action application="set" data="ringback=${us-ring}" />
+     <action application="bridge" data="sofia/gateway/signalwire/+$1"/>
+    </condition>
+   </extension>
+```
 
