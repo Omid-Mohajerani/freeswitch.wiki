@@ -109,5 +109,5 @@ When set, the media (RTP) from the originating endpoint is sent directly to the 
 ```
 
 
-
+Source: https://freeswitch.org/confluence/display/FREESWITCH/mod_dptools%3A+bridge
 
