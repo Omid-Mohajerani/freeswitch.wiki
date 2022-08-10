@@ -1,4 +1,4 @@
-**Learn FreeSWITCH - Part 9 - Bridge Application **
+# Learn FreeSWITCH - Part 9 - Bridge Application 
 
 [Download Presentation](https://github.com/Omid-Mohajerani/freeswitch/raw/main/Slides/Freeswitch_training_part9_Bridge_Application.pptx)
 
