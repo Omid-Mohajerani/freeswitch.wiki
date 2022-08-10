@@ -95,6 +95,19 @@ You may want to simulate ringback to your internal users while you dial a provid
     </condition>
    </extension>
 ```
+## No Media Mode
+No media mode is an SDP Passthrough feature that permits two endpoints that can see each other (no N.A.T.) to connect their media sessions directly while FreeSWITCH maintains control of the SIP signaling.
+
+When set, the media (RTP) from the originating endpoint is sent directly to the destination endpoint and vice versa. The signaling (SIP) for both endpoints still goes through FreeSWITCH, but the media is point-to-point.
+```XML
+ <extension name="Bridge Call to a User">
+  <condition field="destination_number" expression="^1000$">
+   <action application="set" data="bypass_media=true"/>
+   <action application="bridge" data="user/1000@company-a.omid.blog"/>
+  </condition>
+ </extension>
+```
+
 
 
 
