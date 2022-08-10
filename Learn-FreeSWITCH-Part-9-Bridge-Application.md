@@ -8,3 +8,11 @@ Learn FreeSWITCH - Part 9 - Bridge Application
     </condition>
    </extension>
 ```
+## Bridge call to a user
+```XML
+ <extension name="Brige Call to a User">
+  <condition field="destination_number" expression="^1000$">
+   <action application="bridge" data="user/1000@company-a.omid.blog"/>
+  </condition>
+ </extension>
+```
