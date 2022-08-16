@@ -33,15 +33,11 @@ exit
 ```
 User postgrersql as FreeSWITCH coredb
 ```
-vim /etc/freeswitch/autoload_configs/db.conf.xml
+vim /etc/freeswitch/autoload_configs/switch.conf.xml
 ```
 ```
-<configuration name="db.conf" description="LIMIT DB Configuration">
-  <settings>
-    <!--<param name="odbc-dsn" value="dsn:user:pass"/>-->
-    <param name="odbc-dsn" value="pgsql://hostaddr=127.0.0.1 dbname=freeswitchcore  user=freeswitchuser password='mysecurrepass'"/>
-  </settings>
-</configuration>
+<param name="core-db-dsn" value="pgsql://hostaddr=127.0.0.1 dbname=freeswitchcore user=freeswitchuser password='mysecurepass' options='-c client_min_messages=NOTICE' application_name='freeswitch'" />
+
 ```
 restart freeswitch
 ```
