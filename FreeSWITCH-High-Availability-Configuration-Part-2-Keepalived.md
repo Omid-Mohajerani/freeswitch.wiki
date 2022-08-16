@@ -178,4 +178,17 @@ vim /etc/freeswitch/autoload_configs/switch.conf.xml
 ```
 <param name="switchname" value="freeswitch"/>
 ```
+## Listen on floating IP Address
+Make sure that the SIP profiles are set to listen on your floating IP
+```
+vim /etc/freeswitch/sip_profiles/internal.xml
+```
+Edit the following parameters to your Virtual IP address
+```
+<param name="rtp-ip" value="10.10.10.150"/>
+<param name="sip-ip" value="10.10.10.150"/>
+<param name="presence-hosts" value="10.10.10.150"/>
+```
+
+
 
