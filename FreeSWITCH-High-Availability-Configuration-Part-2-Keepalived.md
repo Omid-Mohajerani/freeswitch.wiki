@@ -176,6 +176,6 @@ The hostname on both machines needs to be the same, as the sql query to recover 
 vim /etc/freeswitch/autoload_configs/switch.conf.xml
 ```
 ```
-<param name="switchname" value="freeswitch01"/>
+<param name="switchname" value="freeswitch"/>
 ```
 
