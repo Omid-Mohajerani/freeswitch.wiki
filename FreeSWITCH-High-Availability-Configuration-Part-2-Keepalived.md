@@ -66,6 +66,9 @@ vrrp_instance VI_FREESW {
     smtp_alert
 } 
 ```
+```
+systemctl restart keepalived
+```
 ## Node 2 
 ```
 global_defs {
@@ -109,6 +112,9 @@ vrrp_instance VI_FREESW {
     }
     smtp_alert
 } 
+```
+```
+systemctl restart keepalived
 ```
 ## Perl Scripts
 vim /etc/freeswitch/ka-status.pl
