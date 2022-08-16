@@ -1,5 +1,3 @@
-# FreeSWITCH High Availability Configuration - Part 2 - Keepalived
-
 OS: Debian 11 (bullseye)
 
 FreeSWITCH installation method: debian packages
