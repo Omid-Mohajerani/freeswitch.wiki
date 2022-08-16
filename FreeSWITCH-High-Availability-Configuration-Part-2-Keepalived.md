@@ -170,4 +170,12 @@ if ( $state eq "MASTER" )
     system("/usr/bin/fs_cli", "-x", "reload mod_skinny");
 }
 ```
+## Set the same hostname for both nodes
+The hostname on both machines needs to be the same, as the sql query to recover calls, selects by hostname. To do this, simply set the following parameter in switch.conf.xml on both FS instances to the same value:
+```
+vim /etc/freeswitch/autoload_configs/switch.xml
+```
+```
+<param name="switchname" value="freeswitch01"/>
+```
 
