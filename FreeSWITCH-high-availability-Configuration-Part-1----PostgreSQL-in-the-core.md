@@ -29,6 +29,8 @@ su - freeswitchuser
 exit postgersql db
 ```
 \q
+```
+```
 exit
 ```
 User postgrersql as FreeSWITCH coredb
