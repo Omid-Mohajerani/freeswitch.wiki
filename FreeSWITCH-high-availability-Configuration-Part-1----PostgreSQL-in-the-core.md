@@ -26,4 +26,15 @@ check
 ```
 su - freeswitchuser
 ```
-
+User postgrersql as FreeSWITCH coredb
+```
+vim /etc/freeswitch/autoload_configs/db.conf.xml
+```
+```
+<configuration name="db.conf" description="LIMIT DB Configuration">
+  <settings>
+    <!--<param name="odbc-dsn" value="dsn:user:pass"/>-->
+    <param name="odbc-dsn" value="pgsql://hostaddr=127.0.0.1 dbname=freeswitchcore  user=freeswitchuser password='mysecurrepass'"/>
+  </settings>
+</configuration>
+```
