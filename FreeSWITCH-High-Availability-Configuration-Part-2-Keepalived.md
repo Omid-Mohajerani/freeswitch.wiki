@@ -1,1 +1,1 @@
-FreeSWITCH High Availability Configuration Part 2 Keepalived
+FreeSWITCH High Availability Configuration - Part 2 - Keepalived
