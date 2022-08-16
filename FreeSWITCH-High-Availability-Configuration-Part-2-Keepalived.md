@@ -10,3 +10,7 @@ sudo apt-get install linux-headers-$(uname -r)
 ```
 sudo apt-get install keepalived
 ```
+Keepalived Configuration
+```
+vim /etc/keepalived/keepalived.conf
+```
