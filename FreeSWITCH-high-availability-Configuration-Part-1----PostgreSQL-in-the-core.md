@@ -4,7 +4,7 @@ apt-get install postgresql libpq-dev
 ```
 create core db user
 ```
-useradd -d /home/freeswitchuser -m freeswitchsuser
+/usr/sbin/useradd -d /home/freeswitchuser -m freeswitchsuser
 ```
 su to postgres
 ```
