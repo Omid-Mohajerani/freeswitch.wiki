@@ -2,3 +2,16 @@ install postgres & lib
 ```
 apt-get install postgresql libpq-dev
 ```
+create core db user
+```
+useradd  -d/home/freewitchuser -m freeswitchsuser
+```
+su to postgres
+```
+su - posgres
+```
+create user & db
+```
+$ createuser freeswitchuser
+$ createdb -O freeswitchuser freeswitchcore
+```
