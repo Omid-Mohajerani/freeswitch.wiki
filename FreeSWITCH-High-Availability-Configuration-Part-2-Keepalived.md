@@ -189,6 +189,6 @@ Edit the following parameters to your Virtual IP address
 <param name="sip-ip" value="10.10.10.150"/>
 <param name="presence-hosts" value="10.10.10.150"/>
 ```
-
+echo 1 > /proc/sys/net/ipv4/ip_nonlocal_bind
 
 
