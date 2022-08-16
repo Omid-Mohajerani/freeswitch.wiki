@@ -45,6 +45,7 @@ vim /etc/freeswitch/autoload_configs/db.conf.xml
 ```
 restart freeswitch
 ```
+fs_cli
 fs_cli> fsctl shutdown restart now
 
 ```
