@@ -1,6 +1,6 @@
 install postgres & lib
 ```
-apt-get install postgresql libpq-dev
+apt-get install postgresql libpq-dev postgresql-contrib
 ```
 create core db user
 ```
