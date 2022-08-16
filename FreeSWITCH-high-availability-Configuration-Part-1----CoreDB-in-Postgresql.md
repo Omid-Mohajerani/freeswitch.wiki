@@ -15,3 +15,15 @@ create user & db
 $ createuser freeswitchuser
 $ createdb -O freeswitchuser freeswitchcore
 ```
+alter user pass
+```
+psql freeswitchcore
+```
+```
+alter user freeswitchuser with password 'mysecurepass';
+```
+check 
+```
+su - freeswitchuser
+```
+
