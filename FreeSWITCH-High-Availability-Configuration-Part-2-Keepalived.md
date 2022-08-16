@@ -26,7 +26,7 @@ vim /etc/keepalived/keepalived.conf
 ```
 global_defs {
     notification_email {
-        your_email_address
+        omid.mohajerani@gmail.com
     }
     smtp_server smtp_server_ip_or_hostname
     smtp_connect_timeout 30
@@ -34,7 +34,7 @@ global_defs {
 }
  
 vrrp_script chk_fs {
-    script "/local/freeswitch/ka-status.pl"
+    script "/etc/freeswitch/ka-status.pl"
     interval 10
 }
  
@@ -45,7 +45,7 @@ vrrp_script chk_fs_port {
  
 vrrp_instance VI_FREESW {
     state MASTER
-    interface eth0
+    interface ens18
     virtual_router_id 51
     # higher is preferred for master
     # disable to have failover be sticky
@@ -53,12 +53,11 @@ vrrp_instance VI_FREESW {
     advert_int 1
     authentication {
         auth_type PASS
-        auth_pass xxxxxxxxxxxxxxxx
+        auth_pass mykeepalivedpassword
     }
-    notify "/local/freeswitch/ka-notify.pl"
+    notify "/etc/freeswitch/ka-notify.pl"
     virtual_ipaddress {
-        10.0.0.10 dev eth0
-        10.1.0.10 dev eth1
+        10.10.10.150 dev ens18
     }
     track_script {
         chk_fs
