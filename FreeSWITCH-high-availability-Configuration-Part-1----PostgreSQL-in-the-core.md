@@ -44,11 +44,14 @@ restart freeswitch
 fs_cli
 fs_cli> fsctl shutdown restart now
 ```
-check if database is ceated
+check if database is created
 ```
 su - freeswitchuser
 ```
 ```
 psql freeswitchcore
 ```
-
+```
+freeswitchcore=> \dt
+```
+![](https://github.com/Omid-Mohajerani/freeswitch/blob/main/screenshots/FreeSWITCH_HA_01.png?raw=true)
