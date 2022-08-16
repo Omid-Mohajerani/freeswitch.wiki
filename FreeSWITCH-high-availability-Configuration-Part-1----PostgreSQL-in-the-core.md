@@ -26,6 +26,11 @@ check
 ```
 su - freeswitchuser
 ```
+exit postgersql db
+```
+\q
+exit
+```
 User postgrersql as FreeSWITCH coredb
 ```
 vim /etc/freeswitch/autoload_configs/db.conf.xml
