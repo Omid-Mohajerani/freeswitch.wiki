@@ -184,6 +184,16 @@ Edit the following parameters to your Virtual IP address
 <param name="sip-ip" value="10.10.10.150"/>
 <param name="presence-hosts" value="10.10.10.150"/>
 ```
-echo 1 > /proc/sys/net/ipv4/ip_nonlocal_bind
 
+## Binding to Non-local IP addresses permanently
+```
+sudo vi /etc/sysctl.d/99-custom.conf
+```
+```
+## allow Nginx to start and bind to non-local IP ##
+net.ipv4.ip_nonlocal_bind=1
+```
+```
+sudo sysctl -f /etc/sysctl.d/99-custom.conf
+```
 
