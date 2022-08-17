@@ -173,7 +173,7 @@ vim /etc/freeswitch/autoload_configs/switch.conf.xml
 ```
 <param name="switchname" value="freeswitch"/>
 ```
-## Listen on floating IP Address
+## Listen on floating IP Address (Run on both nodes)
 Make sure that the SIP profiles are set to listen on your floating IP
 ```
 vim /etc/freeswitch/sip_profiles/internal.xml
