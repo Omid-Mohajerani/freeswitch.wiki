@@ -30,3 +30,26 @@ After recording stops, the record app sets the following read-only [channel vari
 
 [playback_terminator_used](https://freeswitch.org/confluence/display/FREESWITCH/playback_terminator_used) — TouchTone digit used to terminate recording
 
+## Speak Application in FreeSWITCH
+
+Speaks a string or file of text to the channel using the defined text-to-speech engine.
+
+![](https://github.com/Omid-Mohajerani/freeswitch/blob/main/screenshots/Learn_FreeSWITCH_part10_03_record.png?raw=true)
+
+```XML
+ <extension name="flite">
+   <condition field="destination_number" expression="^50002">
+     <action application="set" data="tts_engine=flite"/>
+     <action application="set" data="tts_voice=slt"/>/
+     <action application="speak" data="For sales please press 1, for support please press 2"/>
+   </condition>
+ </extension>
+```
+Voices are 16khz, and are:
+
+slt (female voice)
+rms (male voice)
+awb (male voice)
+kal (male voice)
+
+
