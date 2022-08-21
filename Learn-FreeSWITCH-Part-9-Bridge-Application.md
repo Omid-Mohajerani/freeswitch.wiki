@@ -2,7 +2,7 @@
 
 [Download Presentation](https://github.com/Omid-Mohajerani/freeswitch/raw/main/Slides/Freeswitch_training_part9_Bridge_Application.pptx)
 
-Link to Video Training on Youtube: TBC
+Link to Video Training on Youtube: https://www.youtube.com/watch?v=OzdEY6lNfYE&list=PLcrU7LQXdqpezY3jiVuKMQhbd0Brafz1D&index=9
 
 ## Bridge an incoming call to an external SIP address or termination provider.
 ```XML
