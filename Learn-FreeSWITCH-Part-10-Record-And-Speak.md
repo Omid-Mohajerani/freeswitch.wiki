@@ -48,8 +48,11 @@ Speaks a string or file of text to the channel using the defined text-to-speech 
 Voices are 16khz, and are:
 
 slt (female voice)
+
 rms (male voice)
+
 awb (male voice)
+
 kal (male voice)
 
 
