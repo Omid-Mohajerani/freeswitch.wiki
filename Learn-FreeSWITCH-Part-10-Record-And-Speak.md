@@ -19,3 +19,12 @@ Record application is used to record voice messages
     </condition>
   </extension>
 ```
+### How to Stop Recording?
+Either by hanging up, or setting the [playback_terminators](https://freeswitch.org/confluence/display/FREESWITCH/playback_terminators) variable.
+
+After recording stops, the record app sets the following read-only [channel variables](https://freeswitch.org/confluence/display/FREESWITCH/Variables):
+
+[record_ms](https://freeswitch.org/confluence/display/FREESWITCH/record_ms) — duration of most recently recorded file in milliseconds
+[record_samples](https://freeswitch.org/confluence/display/FREESWITCH/record_samples) — number of recorded samples
+[playback_terminator_used](https://freeswitch.org/confluence/display/FREESWITCH/playback_terminator_used) — TouchTone digit used to terminate recording
+
