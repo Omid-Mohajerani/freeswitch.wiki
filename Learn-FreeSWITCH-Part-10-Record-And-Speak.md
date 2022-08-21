@@ -56,3 +56,9 @@ awb (male voice)
 kal (male voice)
 
 
+Reference:
+https://freeswitch.org/confluence/pages/viewpage.action?pageId=6587041
+https://freeswitch.org/confluence/display/FREESWITCH/mod_dptools%3A+speak
+https://freeswitch.org/confluence/display/FREESWITCH/mod_flite
+
+Link to Download PowerPoint
