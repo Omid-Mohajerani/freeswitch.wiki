@@ -12,6 +12,18 @@ vim /usr/local/freeswitch/conf/vars.xml
 
 ```
 <X-PRE-PROCESS cmd="set" data="console_loglevel=WARNING"/>
+
 ```
+
+fs_cli -x "reloadxml"
+
+Verify if failed registration attempts are in log 
+
+tail -F /usr/local/freeswitch/log/freeswitch.log
+
+And try to register an account with wrong password
+
+
+
 
 
