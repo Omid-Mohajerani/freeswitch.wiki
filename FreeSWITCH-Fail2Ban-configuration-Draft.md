@@ -8,4 +8,10 @@ vim /usr/local/freeswitch/conf/sip_profiles/external.xml
 ```
 fs_cli -x "reload mod_sofia"
 
+vim /usr/local/freeswitch/conf/vars.xml
+
+```
+<X-PRE-PROCESS cmd="set" data="console_loglevel=WARNING"/>
+```
+
 
