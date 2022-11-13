@@ -23,6 +23,12 @@ tail -F /usr/local/freeswitch/log/freeswitch.log
 
 And try to register an account with wrong password
 
+```
+2022-11-13 20:06:39.510467 95.40% [WARNING] sofia_reg.c:1846 SIP auth challenge (REGISTER) on sofia profile 'internal' for [1000@95.179.253.231] from ip 95.90.235.37
+2022-11-13 20:06:39.670799 95.40% [WARNING] sofia_reg.c:1791 SIP auth failure (REGISTER) on sofia profile 'internal' for [1000@95.179.253.231] from ip 95.90.235.37
+```
+
+
 
 
 
