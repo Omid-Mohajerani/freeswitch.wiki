@@ -36,6 +36,14 @@ install fail2ban
 apt-get install fail2ban
 ```
 
+vim /etc/fail2ban/jail.conf to see the current config
+
+vim /etc/fail2ban/jail.d/freeswitch.local
+
+
+
+
+
 
 
 
