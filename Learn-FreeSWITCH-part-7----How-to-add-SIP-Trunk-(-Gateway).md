@@ -133,6 +133,6 @@ reloadxml
 sofia profile omid start
 ```
 To verify of the trunk is registered use "sofia status" command in freeswitch console 
-
+![](https://github.com/Omid-Mohajerani/freeswitch/blob/main/screenshots/Softa_Status.png?raw=true)
 
 
