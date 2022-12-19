@@ -28,10 +28,11 @@ Note: Change 139.59.210.202 to your freeSWITCH Server IP Address.
 
 ## Add Gateway 
 
+```
 mkdir /etc/freeswitch/sip_profiles/gateways
 
 vim /etc/freeswitch/sip_profiles/gateways/signalwire.xml
-
+```
 ```XML
 <gateway name="SignalWire">
           <param name="username" value="freeswitch"/>
