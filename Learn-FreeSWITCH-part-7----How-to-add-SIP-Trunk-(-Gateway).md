@@ -126,8 +126,11 @@ vim /etc/freeswitch/dialplan/company-a.xml
 ***
 ## Reload SIP Profile and XML
 fs_cli
-reloadxml
-sofia profile omid restart
 
+```
+reloadxml
+
+sofia profile omid start
+```
 
 
