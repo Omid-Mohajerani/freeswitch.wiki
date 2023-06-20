@@ -133,3 +133,13 @@ root@uatserver:/usr/share/freeswitch/sounds/music$ tree
     └── suite-espanola-op-47-leyenda.wav
 
 ```
+
+## Overriding Music on Hold: 
+
+cc_moh_override overrides the queue's default Music On Hold.
+
+example usage
+
+```
+ <action application="set" data="cc_moh_override=/usr/share/freeswitch/sounds/en/us/callie/misc/48000/misc-chicago_each_summer.wav" />
+```
