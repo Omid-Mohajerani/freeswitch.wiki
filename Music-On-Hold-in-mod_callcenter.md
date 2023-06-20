@@ -1,4 +1,41 @@
-In conf/vars.xml the default is defined:
+Queues in FreeSWITCH are defined in conf/autoload_configs/callcenter.conf.xml
+
+```
+vim /etc/freeswitch/autoload_configs/callcenter.conf.xml
+```
+
+A sample Queue defintion 
+
+```
+  <queues>
+
+    <queue name="support@default">
+      <param name="strategy" value="longest-idle-agent"/>
+      <param name="moh-sound" value="$${hold_music}"/>
+      <!--<param name="record-template" value="$${recordings_dir}/${strftime(%Y-%m-%d-%H-%M-%S)}.${destination_number}.${caller_id_number}.${uuid}.wav"/>-->
+      <param name="time-base-score" value="system"/>
+      <param name="max-wait-time" value="10"/>
+      <param name="max-wait-time-with-no-agent" value="0"/>
+      <param name="max-wait-time-with-no-agent-time-reached" value="5"/>
+      <param name="tier-rules-apply" value="false"/>
+      <param name="tier-rule-wait-second" value="300"/>
+      <param name="tier-rule-wait-multiply-level" value="true"/>
+      <param name="tier-rule-no-agent-no-wait" value="false"/>
+      <param name="discard-abandoned-after" value="60"/>
+      <param name="abandoned-resume-allowed" value="false"/>
+    </queue>
+
+  </queues>
+```
+
+Music On Hold is defined with moh-sound parameter 
+
+```
+ <param name="moh-sound" value="$${hold_music}"/>
+```
+
+$${hold_music} is defined in the conf/vars.xml 
+
 
 ```
 <X-PRE-PROCESS cmd="set" data="hold_music=local_stream://moh"/>
