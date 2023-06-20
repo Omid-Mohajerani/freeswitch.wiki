@@ -1,3 +1,12 @@
+In conf/vars.xml the default is defined:
+
+```
+<X-PRE-PROCESS cmd="set" data="hold_music=local_stream://moh"/>
+```
+
+which points to sound files defined in conf/autoload_configs/local_stream.conf.xml
+
+
 ```
 vim /etc/freeswitch/autoload_configs/local_stream.conf.xml
 ```
