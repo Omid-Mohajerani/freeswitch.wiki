@@ -66,3 +66,33 @@ vim /etc/freeswitch/autoload_configs/local_stream.conf.xml
 
 $${sounds_dir} = /usr/share/freeswitch/sounds/
 
+```
+root@uatserver:/usr/share/freeswitch/sounds/music$ tree
+.
+├── 16000
+│   ├── danza-espanola-op-37-h-142-xii-arabesca.wav
+│   ├── partita-no-3-in-e-major-bwv-1006-1-preludio.wav
+│   ├── ponce-preludio-in-e-major.wav
+│   └── suite-espanola-op-47-leyenda.wav
+├── 32000
+│   ├── danza-espanola-op-37-h-142-xii-arabesca.wav
+│   ├── partita-no-3-in-e-major-bwv-1006-1-preludio.wav
+│   ├── ponce-preludio-in-e-major.wav
+│   └── suite-espanola-op-47-leyenda.wav
+├── 48000
+│   ├── danza-espanola-op-37-h-142-xii-arabesca.wav
+│   ├── flac
+│   │   ├── danza-espanola-op-37-h-142-xii-arabesca.flac
+│   │   ├── partita-no-3-in-e-major-bwv-1006-1-preludio.flac
+│   │   ├── ponce-preludio-in-e-major.flac
+│   │   └── suite-espanola-op-47-leyenda.flac
+│   ├── partita-no-3-in-e-major-bwv-1006-1-preludio.wav
+│   ├── ponce-preludio-in-e-major.wav
+│   └── suite-espanola-op-47-leyenda.wav
+└── 8000
+    ├── danza-espanola-op-37-h-142-xii-arabesca.wav
+    ├── partita-no-3-in-e-major-bwv-1006-1-preludio.wav
+    ├── ponce-preludio-in-e-major.wav
+    └── suite-espanola-op-47-leyenda.wav
+
+```
