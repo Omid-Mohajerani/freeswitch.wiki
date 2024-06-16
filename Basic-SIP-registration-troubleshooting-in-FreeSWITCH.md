@@ -83,6 +83,8 @@ reg_user,realm,token,url,expires,network_ip,network_port,network_proto,hostname,
 
 ### sofia profile internal siptrace on
 
+Sample Output for Successful Registration
+
 ```
 freeswitch@fs01> sofia profile internal siptrace on
 Enabled sip debugging on internal
@@ -157,7 +159,7 @@ Content-Length: 0
 recv 804 bytes from tcp/[176.0.204.22]:19350 at 19:17:52.228747:
 ```
 
-SIP Debug for the wrong password
+#### Sample Output for the wrong password
 
 ```
 freeswitch@fs01>
