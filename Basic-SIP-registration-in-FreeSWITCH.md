@@ -1,8 +1,8 @@
 ## List All Users
 
-```
-list_users
-```
+
+### list_users
+
 
 ```
 freeswitch@fs01> list_users
