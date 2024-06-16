@@ -70,7 +70,14 @@ reg_user,realm,token,url,expires,network_ip,network_port,network_proto,hostname,
 ```
 
 ## sngrep
+
+### Successful Registration
+
 ![SIP REGISTER FREESWITCH](https://github.com/Omid-Mohajerani/freeswitch/blob/main/screenshots/13_FreeSWITCH_REGISTER.png?raw=true)
+
+### Wrong Password
+
+![SIP REGISTER WRONG PASSWORD - UNAUTHORISED](https://github.com/Omid-Mohajerani/freeswitch/blob/main/screenshots/13_FreeSWITCH_REGISTER13_FreeSWITCH_REGISTER_WRONG_PASS.png?raw=true)
 
 ## Enable SIP Tracing
 
