@@ -1,4 +1,4 @@
-List All Users
+## List All Users
 
 ```
 list_users
@@ -28,8 +28,10 @@ userid|context|domain|group|contact|callgroup|effective_caller_id_name|effective
 1018|default|165.22.69.227|default|error/user_not_registered|techsupport|Extension 1018|1018
 1019|default|165.22.69.227|default|error/user_not_registered|techsupport|Extension 1019|1019
 ```
-Listing Online Users
+## Listing Registered Users
 
+
+### list_users
 
 
 ```
