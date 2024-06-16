@@ -156,3 +156,71 @@ Content-Length: 0
 
 recv 804 bytes from tcp/[176.0.204.22]:19350 at 19:17:52.228747:
 ```
+
+SIP Debug for the wrong password
+
+```
+freeswitch@fs01>
+recv 543 bytes from tcp/[176.0.204.22]:19350 at 19:25:14.150064:
+------------------------------------------------------------------------
+REGISTER sip:165.22.69.227;transport=TCP SIP/2.0
+Via: SIP/2.0/TCP 192.168.43.137:59898;rport;branch=z9hG4bK-524287-1---c24f62a0ce12e2c5
+Max-Forwards: 70
+Contact: <sip:1000@176.0.204.22:19341;transport=tcp;rinstance=3491d4f77c8d6d5e>
+To: <sip:1000@165.22.69.227>
+From: <sip:1000@165.22.69.227>;tag=3ddf4901
+Call-ID: daJJ9PLaqkslksG2-NDgUQ..
+CSeq: 1 REGISTER
+Expires: 600
+Allow: INVITE,ACK,CANCEL,BYE,NOTIFY,REFER,MESSAGE,OPTIONS,INFO,SUBSCRIBE
+User-Agent: Z 5.5.13 v2.10.18.3
+Allow-Events: presence, kpml, talk
+Content-Length: 0
+
+
+send 644 bytes to tcp/[176.0.204.22]:19350 at 19:25:14.150823:
+------------------------------------------------------------------------
+SIP/2.0 401 Unauthorized
+Via: SIP/2.0/TCP 192.168.43.137:59898;rport=19350;branch=z9hG4bK-524287-1---c24f62a0ce12e2c5;received=176.0.204.22
+From: <sip:1000@165.22.69.227>;tag=3ddf4901
+To: <sip:1000@165.22.69.227>;tag=c5H47ey3N8v6p
+Call-ID: daJJ9PLaqkslksG2-NDgUQ..
+CSeq: 1 REGISTER
+User-Agent: FreeSWITCH-mod_sofia/1.10.11-release-25-f24064f7c9~64bit
+Allow: INVITE, ACK, BYE, CANCEL, OPTIONS, MESSAGE, INFO, UPDATE, REGISTER, REFER, NOTIFY, PUBLISH, SUBSCRIBE
+Supported: timer, path, replaces
+WWW-Authenticate: Digest realm="165.22.69.227", nonce="e8fc24ad-17cc-4fb2-a6b9-e2fb0eeea20e", algorithm=MD5, qop="auth"
+Content-Length: 0
+
+
+recv 808 bytes from tcp/[176.0.204.22]:19350 at 19:25:14.308741:
+------------------------------------------------------------------------
+REGISTER sip:165.22.69.227;transport=TCP SIP/2.0
+Via: SIP/2.0/TCP 192.168.43.137:59898;rport;branch=z9hG4bK-524287-1---027f7362c9220335
+Max-Forwards: 70
+Contact: <sip:1000@176.0.204.22:19341;transport=tcp;rinstance=3491d4f77c8d6d5e>
+To: <sip:1000@165.22.69.227>
+From: <sip:1000@165.22.69.227>;tag=3ddf4901
+Call-ID: daJJ9PLaqkslksG2-NDgUQ..
+CSeq: 2 REGISTER
+Expires: 600
+Allow: INVITE,ACK,CANCEL,BYE,NOTIFY,REFER,MESSAGE,OPTIONS,INFO,SUBSCRIBE
+User-Agent: Z 5.5.13 v2.10.18.3
+Authorization: Digest username="1000",realm="165.22.69.227",nonce="e8fc24ad-17cc-4fb2-a6b9-e2fb0eeea20e",uri="sip:165.22.69.227;transport=TCP",response="991b63659eb1aa944f6eabae17e916a3",cnonce="0d24d425e60b04fe281ec23854c1552d",nc=00000001,qop=auth,algorithm=MD5
+Allow-Events: presence, kpml, talk
+Content-Length: 0
+
+
+send 520 bytes to tcp/[176.0.204.22]:19350 at 19:25:14.309475:
+------------------------------------------------------------------------
+SIP/2.0 403 Forbidden
+Via: SIP/2.0/TCP 192.168.43.137:59898;rport=19350;branch=z9hG4bK-524287-1---027f7362c9220335;received=176.0.204.22
+From: <sip:1000@165.22.69.227>;tag=3ddf4901
+To: <sip:1000@165.22.69.227>;tag=DeBX99e7jHKSj
+Call-ID: daJJ9PLaqkslksG2-NDgUQ..
+CSeq: 2 REGISTER
+User-Agent: FreeSWITCH-mod_sofia/1.10.11-release-25-f24064f7c9~64bit
+Allow: INVITE, ACK, BYE, CANCEL, OPTIONS, MESSAGE, INFO, UPDATE, REGISTER, REFER, NOTIFY, PUBLISH, SUBSCRIBE
+Supported: timer, path, replaces
+Content-Length: 0
+```
