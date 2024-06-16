@@ -70,5 +70,5 @@ reg_user,realm,token,url,expires,network_ip,network_port,network_proto,hostname,
 ```
 
 ## sngrep
-
+![SIP REGISTER FREESWITCH](https://github.com/Omid-Mohajerani/freeswitch/blob/main/screenshots/13_FreeSWITCH_REGISTER.png?raw=true)
 
