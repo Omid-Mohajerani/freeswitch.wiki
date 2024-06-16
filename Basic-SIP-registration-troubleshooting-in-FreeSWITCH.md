@@ -83,7 +83,7 @@ reg_user,realm,token,url,expires,network_ip,network_port,network_proto,hostname,
 
 ### sofia profile internal siptrace on
 
-Sample Output for Successful Registration
+#### Sample Output for Successful Registration
 
 ```
 freeswitch@fs01> sofia profile internal siptrace on
