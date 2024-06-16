@@ -30,8 +30,8 @@ userid|context|domain|group|contact|callgroup|effective_caller_id_name|effective
 ```
 Listing Online Users
 
-```
-list_users
+
+
 ```
 freeswitch@fs01> list_users
 userid|context|domain|group|contact|callgroup|effective_caller_id_name|effective_caller_id_number
@@ -55,4 +55,14 @@ userid|context|domain|group|contact|callgroup|effective_caller_id_name|effective
 1017|default|165.22.69.227|default|error/user_not_registered|techsupport|Extension 1017|1017
 1018|default|165.22.69.227|default|error/user_not_registered|techsupport|Extension 1018|1018
 1019|default|165.22.69.227|default|error/user_not_registered|techsupport|Extension 1019|1019
+```
+
+### show registrations
+
+```
+freeswitch@fs01> show registrations
+reg_user,realm,token,url,expires,network_ip,network_port,network_proto,hostname,metadata
+1000,165.22.69.227,uYOGrSfg2WoPIbYkTeFyUg..,sofia/internal/sip:1000@176.0.204.22:19350;transport=TCP;rinstance=4443b802a4aee4a7,1718564863,176.0.204.22,19350,tcp,fs01,
+
+1 total.
 ```
