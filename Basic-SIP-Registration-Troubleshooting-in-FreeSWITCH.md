@@ -1,3 +1,6 @@
+[SIP Registration Troubleshooting in FreeSWITCH](https://youtu.be/oq9V5ZGKm8A)
+[![SIP Registration Troubleshooting in FreeSWITCH](https://github.com/Omid-Mohajerani/freeswitch/blob/main/screenshots/Screenshot%202024-06-17%20at%2014.20.18.png?raw=true)](https://youtu.be/oq9V5ZGKm8Ax)
+
 ## List All Users
 
 
