@@ -66,4 +66,4 @@ systemctl enable chrony # auto start
 ```
 ---
 
-Save this guide for future reference or share it with others who need to install FreeSWITCH on Debian 12.
+
