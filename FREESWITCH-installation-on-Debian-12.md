@@ -11,7 +11,7 @@
 ## Step 2: Install FreeSWITCH from the package 
 Change TOKEN with your token generated in Step1 
 
-```
+```shell
 TOKEN=pat_2Cn6DSDiELEfkVvrzXswpCCv
 apt-get update && apt-get install -y freeswitch-meta-all
 echo "machine freeswitch.signalwire.com login signalwire password $TOKEN" > /etc/apt/auth.conf
