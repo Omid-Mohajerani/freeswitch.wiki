@@ -20,3 +20,22 @@ echo "deb [signed-by=/usr/share/keyrings/signalwire-freeswitch-repo.gpg] https:/
 echo "deb-src [signed-by=/usr/share/keyrings/signalwire-freeswitch-repo.gpg] https://freeswitch.signalwire.com/repo/deb/debian-release/ `lsb_release -sc` main" >> /etc/apt/sources.list.d/freeswitch.list
 apt-get update && apt-get install -y freeswitch-meta-all
 ```
+
+Step3: Enable and Start the FreeSWITCH service
+```shell
+systemctl enable freeswitch
+systemctl start freeswitch
+```
+
+## Install Some useful packages (optional)
+```shell
+apt -y install unbound
+systemctl start unbound
+systemctl enable unbound
+apt -y install haveged
+systemctl start haveged
+systemctl enable haveged
+apt -y install chrony   # installation
+systemctl start chrony  # start
+systemctl enable chrony # auto start
+```
