@@ -42,8 +42,7 @@ systemctl start freeswitch
 
 ## Step 4: Install Useful Optional Packages  
 
-To enhance the system's performance and reliability, install the following optional packages:  
-
+ 
 ### Install and Configure `unbound`
 ```shell
 apt -y install unbound
