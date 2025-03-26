@@ -7,7 +7,7 @@ apt-get update && apt-get install -yq gnupg2 wget lsb-release git
 
 ## Step 2: Add SignalWire FreeSWITCH Repository
 ```bash
-TOKEN=your_personal_access_token_here
+TOKEN=pat_q3zNDnuUEQdMwyYz594MGTYj
 wget --http-user=signalwire --http-password=$TOKEN -O /usr/share/keyrings/signalwire-freeswitch-repo.gpg https://freeswitch.signalwire.com/repo/deb/debian-release/signalwire-freeswitch-repo.gpg
 echo "machine freeswitch.signalwire.com login signalwire password $TOKEN" > /etc/apt/auth.conf
 echo "deb [signed-by=/usr/share/keyrings/signalwire-freeswitch-repo.gpg] https://freeswitch.signalwire.com/repo/deb/debian-release/ $(lsb_release -sc) main" > /etc/apt/sources.list.d/freeswitch.list
