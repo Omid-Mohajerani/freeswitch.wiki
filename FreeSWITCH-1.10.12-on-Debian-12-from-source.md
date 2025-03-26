@@ -74,16 +74,18 @@ export PATH
 ```
 
 
-Enabeling required Modes 
-for example mode esl
+Step 11: Enabling Required Modules
+
+For example, enabling mod_esl:
 
 cd /usr/src/freeswitch/
 make mod_esl-install
 
 vim /usr/local/freeswitch/modules.conf
 
-enable mod_esl
+Enable mod_esl in the configuration file, then restart FreeSWITCH:
 
-Systemctl restart freeswitch
+systemctl restart freeswitch
+
 
 
