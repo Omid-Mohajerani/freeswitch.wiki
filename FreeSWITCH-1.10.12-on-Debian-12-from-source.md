@@ -2,7 +2,7 @@
 
 ## Step 1: Update System and Install Dependencies
 ```bash
-apt-get update && apt-get install -yq gnupg2 wget lsb-release git
+apt-get update && apt-get install -yq gnupg2 wget lsb-release git libssl-dev libevent-dev
 ```
 
 ## Step 2: Add SignalWire FreeSWITCH Repository
@@ -72,4 +72,18 @@ ps aux | grep freeswitch
 PATH=$PATH:/usr/local/freeswitch/bin
 export PATH
 ```
+
+
+Enabeling required Modes 
+for example mode esl
+
+cd /usr/src/freeswitch/
+make mod_esl-install
+
+vim /usr/local/freeswitch/modules.conf
+
+enable mod_esl
+
+Systemctl restart freeswitch
+
 
